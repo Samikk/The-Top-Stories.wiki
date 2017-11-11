@@ -31,7 +31,9 @@ If a company can pay you on the spot, then most likely they are a middle man who
 This article was brought to you by:
 
 [Melbourne Gold Company](http://www.melbournegoldcompany.com.au/)
+
 Suite 701/ 227 Collins Street
+
 Melbourne, VictoriaAustralia. 3000
 
 Phone: (03) 8678 2085
