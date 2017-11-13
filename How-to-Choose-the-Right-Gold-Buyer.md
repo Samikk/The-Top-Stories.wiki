@@ -9,7 +9,7 @@ If a gold buyer doesn't say that their company is an actual metals refinery or d
 
 ### 2.  Make sure your gold is protected when it is en route to the gold buyer
 
-If you can’t go visit a physical store, some gold buyerswill offer a mail in service for your gold. Be careful with this option as many gold buyers only insure the gold you send in for up the $100; after that, it is your responsibility to ensure it. This can cost you a lot if the package is lost in the mail. A really good gold buyer has the resources to send secured courier for your gold for its full value. Look for a company that insures packages for up to at least $20,000. This will help guarantee a timely delivery and protection for your gold items until it is either purchased by the gold buyer or returned to you.
+If you can’t go visit a physical store, some [gold buyers](http://www.melbournegoldcompany.com.au/) will offer a mail in service for your gold. Be careful with this option as many gold buyers only insure the gold you send in for up the $100; after that, it is your responsibility to ensure it. This can cost you a lot if the package is lost in the mail. A really good gold buyer has the resources to send secured courier for your gold for its full value. Look for a company that insures packages for up to at least $20,000. This will help guarantee a timely delivery and protection for your gold items until it is either purchased by the gold buyer or returned to you.
 
 
 
