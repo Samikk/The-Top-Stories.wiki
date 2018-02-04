@@ -8,6 +8,7 @@ If you're uncertain what kind of furniture you like, planning to interior decora
 **Local Vs Chain Furniture Stores.**
 
 If you reside in a bigger town or city, opportunities are you'll have many furniture shops to select from. Many cities have both locally-owned, smaller sized shops and big national or local chains to pick from.
+![Going To Furniture Stores](http://www.libraryndp.info/wp-content/uploads/2017/07/furniture-stores-denver-cherry-creek-in-maryland-dallas-fort-worth-area.jpg)
 
 Both local and chain furniture shops have their favorable and negative points. A local store may utilize furniture designers, instead of merely hiring salesmen. Because local, small shops typically concentrate on personal customer service, the workers may have greater knowledge about furniture designs and patterns. On the other side, a local store may not have as big of a choice - they may just have a couple of couches to pick from.
 
