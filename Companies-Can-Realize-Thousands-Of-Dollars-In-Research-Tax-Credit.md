@@ -14,4 +14,7 @@ Similarly, the 179D tax deduction on energy efficiency can also be a possible su
 Racks Jackson is really a Finance editor of KBKG.com. Here author is describing about two tax tools.If you prefer entire article, click on research tax credit & 179d tax deduction for energy efficiency.
 
 # Post Comment:
-So, why don't our beloved leaders just amend the relevant codes? [Tax Preparation Fees](https://taxfyle.com/tax-preparation-fees-pricing) Politicians giving up money they can spend on wars and favorite.
+So, why don't our beloved leaders just amend the relevant codes? **[Tax Preparation Fees](https://taxfyle.com/tax-preparation-fees-pricing)** Politicians giving up money they can spend on wars and favorite.
+
+Also remember that these taxes could be done online by professionals online **[www.taxfyle.com/sales-tax-calculator](https://taxfyle.com/sales-tax-calculator)**. In recent years the IRS has been issuing certified e-file badges.
+
