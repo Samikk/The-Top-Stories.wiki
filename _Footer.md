@@ -1,0 +1,1 @@
+If there isn't the specialized training or skills needed to [start a new business](https://bizop.org/). you intend to start, you can still "be part of it ".Find an individual with the proper training or skills and purchase his / her business.
